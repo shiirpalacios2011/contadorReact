@@ -1,0 +1,29 @@
+# dependencias
+node_modules/
+
+# build
+dist/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# sistema operativo
+.DS_Store
+Thumbs.db
+
+# entorno
+.env
+.env.local
+.env.*.local
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# coverage de tests
+coverage/
